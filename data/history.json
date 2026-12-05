@@ -5391,5 +5391,94 @@
         "timing_score": 50.3
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "fields": [
+      {
+        "slug": "computer-science-ai",
+        "jobs": 388,
+        "sentiment_score": 57.0,
+        "pressure_index": 44.5,
+        "timing_score": 55.5
+      },
+      {
+        "slug": "health-medical",
+        "jobs": null,
+        "sentiment_score": 48.6,
+        "pressure_index": 50.4,
+        "timing_score": 49.6
+      },
+      {
+        "slug": "engineering",
+        "jobs": null,
+        "sentiment_score": 58.0,
+        "pressure_index": 47.8,
+        "timing_score": 52.2
+      },
+      {
+        "slug": "physical-environmental",
+        "jobs": null,
+        "sentiment_score": 53.6,
+        "pressure_index": 49.0,
+        "timing_score": 51.0
+      },
+      {
+        "slug": "biology",
+        "jobs": 327,
+        "sentiment_score": 50.0,
+        "pressure_index": 58.1,
+        "timing_score": 41.9
+      },
+      {
+        "slug": "math-statistics",
+        "jobs": null,
+        "sentiment_score": 52.5,
+        "pressure_index": 49.3,
+        "timing_score": 50.7
+      },
+      {
+        "slug": "psychology",
+        "jobs": 107,
+        "sentiment_score": 52.4,
+        "pressure_index": 56.8,
+        "timing_score": 43.2
+      },
+      {
+        "slug": "business-management",
+        "jobs": null,
+        "sentiment_score": 48.0,
+        "pressure_index": 50.6,
+        "timing_score": 49.4
+      },
+      {
+        "slug": "social-sciences",
+        "jobs": 74,
+        "sentiment_score": 52.6,
+        "pressure_index": 52.3,
+        "timing_score": 47.7
+      },
+      {
+        "slug": "economics-finance",
+        "jobs": 77,
+        "sentiment_score": 40.9,
+        "pressure_index": 51.9,
+        "timing_score": 48.1
+      },
+      {
+        "slug": "politics-government",
+        "jobs": null,
+        "sentiment_score": 53.6,
+        "pressure_index": 49.0,
+        "timing_score": 51.0
+      },
+      {
+        "slug": "humanities",
+        "jobs": 0,
+        "sentiment_score": 47.8,
+        "pressure_index": 50.6,
+        "timing_score": 49.4
+      }
+    ]
   }
 ]
