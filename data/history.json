@@ -5575,24 +5575,24 @@
     "fields": [
       {
         "slug": "computer-science-ai",
-        "jobs": 382,
-        "sentiment_score": 50.0,
-        "pressure_index": 48.5,
-        "timing_score": 51.5
+        "jobs": 390,
+        "sentiment_score": 57.3,
+        "pressure_index": 44.9,
+        "timing_score": 55.1
       },
       {
         "slug": "health-medical",
         "jobs": null,
-        "sentiment_score": 50.0,
-        "pressure_index": 50.0,
-        "timing_score": 50.0
+        "sentiment_score": 47.6,
+        "pressure_index": 50.7,
+        "timing_score": 49.3
       },
       {
         "slug": "engineering",
         "jobs": null,
-        "sentiment_score": 58.1,
-        "pressure_index": 47.7,
-        "timing_score": 52.3
+        "sentiment_score": 57.2,
+        "pressure_index": 48.0,
+        "timing_score": 52.0
       },
       {
         "slug": "physical-environmental",
@@ -5603,59 +5603,59 @@
       },
       {
         "slug": "biology",
-        "jobs": 330,
-        "sentiment_score": 50.0,
-        "pressure_index": 57.5,
-        "timing_score": 42.5
+        "jobs": 336,
+        "sentiment_score": 55.4,
+        "pressure_index": 54.8,
+        "timing_score": 45.2
       },
       {
         "slug": "math-statistics",
         "jobs": null,
-        "sentiment_score": 50.0,
-        "pressure_index": 50.0,
-        "timing_score": 50.0
+        "sentiment_score": 52.9,
+        "pressure_index": 49.2,
+        "timing_score": 50.8
       },
       {
         "slug": "psychology",
-        "jobs": 110,
-        "sentiment_score": 52.4,
-        "pressure_index": 54.5,
-        "timing_score": 45.5
+        "jobs": 122,
+        "sentiment_score": 52.7,
+        "pressure_index": 45.8,
+        "timing_score": 54.2
       },
       {
         "slug": "business-management",
         "jobs": null,
-        "sentiment_score": 48.0,
-        "pressure_index": 50.6,
-        "timing_score": 49.4
+        "sentiment_score": 47.6,
+        "pressure_index": 50.7,
+        "timing_score": 49.3
       },
       {
         "slug": "social-sciences",
-        "jobs": 72,
-        "sentiment_score": 52.3,
-        "pressure_index": 54.9,
-        "timing_score": 45.1
+        "jobs": 73,
+        "sentiment_score": 52.1,
+        "pressure_index": 54.1,
+        "timing_score": 45.9
       },
       {
         "slug": "economics-finance",
-        "jobs": 77,
-        "sentiment_score": 50.0,
-        "pressure_index": 50.0,
-        "timing_score": 50.0
+        "jobs": 78,
+        "sentiment_score": 40.4,
+        "pressure_index": 51.8,
+        "timing_score": 48.2
       },
       {
         "slug": "politics-government",
         "jobs": null,
-        "sentiment_score": 50.0,
-        "pressure_index": 50.0,
-        "timing_score": 50.0
+        "sentiment_score": 55.7,
+        "pressure_index": 48.4,
+        "timing_score": 51.6
       },
       {
         "slug": "humanities",
         "jobs": 0,
-        "sentiment_score": 50.0,
-        "pressure_index": 50.0,
-        "timing_score": 50.0
+        "sentiment_score": 47.4,
+        "pressure_index": 50.7,
+        "timing_score": 49.3
       }
     ]
   }
